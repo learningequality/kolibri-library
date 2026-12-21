@@ -1,0 +1,566 @@
+{
+  "channel": {"title": "Open Stax", "source_domain": "openstax.org", "source_id": "open-stax", "content_id": "fc47aee82e0153e2a30197d3fdee1128"},
+  "subjects": [
+    {"title": "Math", "content_id": "3a0e2787abf05483a8ad680776ad8b32"},
+    {"title": "Science", "content_id": "b7b8364a92da52beb94423a2474fc900"},
+    {"title": "Social Sciences", "content_id": "e31e5e2d2c925b44b371b53424286c36"},
+    {"title": "Humanities", "content_id": "99c7afc05aea53ce95e3d1ead2a84ebc"}
+  ],
+  "books": [
+    {
+      "title": "Calculus Volume 1", "subject": "Math", "cnx_id": "8b89d172-2927-466f-8661-01abc7ccdba4", "content_id": "081916689b535cea9f2cca171907bd41", "status": "keep",
+      "chapters_folder": {"title": "Calculus Volume 1", "content_id": "a85f5d1f64c35821bb7359ff29abfdec"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "0e296144fab75efdb7d187e7a5b89ffd"},
+        {"index": 1, "title": "Chapter 1. Functions and Graphs", "content_id": "7b3b1ce9be2a502f91736bf01ec4cd99"},
+        {"index": 2, "title": "Chapter 2. Limits", "content_id": "ed07eed2729654e7b1445d9fb22f95e9"},
+        {"index": 3, "title": "Chapter 3. Derivatives", "content_id": "5443ab9991f957b99f8ef8dc97f9ffdb"},
+        {"index": 4, "title": "Chapter 4. Applications of Derivatives", "content_id": "8ac13003e80c5199aa0d4091b87873e3"},
+        {"index": 5, "title": "Chapter 5. Integration", "content_id": "5365445b369354a0a06d33ba1f8dea1e"},
+        {"index": 6, "title": "Chapter 6. Applications of Integration", "content_id": "bdb762c69a90519eb001aab3b9047989"},
+        {"index": 7, "title": "Appendix A. Table of Integrals*", "content_id": "b54ffd45b8925a0b8bc8cab6173b8a76"},
+        {"index": 8, "title": "Appendix B. Table of Derivatives*", "content_id": "fada0100b6f354bf8d62032a39861fa8"},
+        {"index": 9, "title": "Appendix C. Review of Pre-Calculus*", "content_id": "edb091e636f85f5c9b25327bc9f8ab4d"},
+        {"index": 10, "title": "Solutions", "content_id": "2b0ee9e0333b5b14a2b97d1b7b0bbdf9", "source_id": "8b89d172-2927-466f-8661-01abc7ccdba4-main-10-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "bb3e6fab269950e09e549553ec6403f8", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "aa60098dce945580850232113b30f9e1", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "b491fc77d18e5b728e5cb7a0bd74172f", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "e322dd17506c5407981c4036029f8421", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Calculus Volume 2", "subject": "Math", "cnx_id": "1d39a348-071f-4537-85b6-c98912458c3c", "content_id": "67d6eccb18e958b7bf27d924922d6343", "status": "keep",
+      "chapters_folder": {"title": "Calculus Volume 2", "content_id": "c24b91039e515e6dad9354ada7cdfb9f"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "44080f62eead5c5b9f717c82c9d146bf"},
+        {"index": 1, "title": "Chapter 1. Integration", "content_id": "816e9e177add5dd9a8211946aa2c5110"},
+        {"index": 2, "title": "Chapter 2. Applications of Integration", "content_id": "94ac878600455d318acbe64967c74d50"},
+        {"index": 3, "title": "Chapter 3. Techniques of Integration", "content_id": "f7d958a4ac275558b29484ed1a799eaf"},
+        {"index": 4, "title": "Chapter 4. Introduction to Differential Equations", "content_id": "3cb14af43dcb543ea3918648cd18d78b"},
+        {"index": 5, "title": "Chapter 5. Sequences and Series", "content_id": "2b009497ead85223bc5c2af4372d1446"},
+        {"index": 6, "title": "Chapter 6. Power Series", "content_id": "6a77608aaebc58e990c09ebea15ef5c4"},
+        {"index": 7, "title": "Chapter 7. Parametric Equations and Polar Coordinates", "content_id": "eddb8600a0095e378daf65f368f16272"},
+        {"index": 8, "title": "Appendix A. Table of Integrals*", "content_id": "b54ffd45b8925a0b8bc8cab6173b8a76"},
+        {"index": 9, "title": "Appendix B. Table of Derivatives*", "content_id": "fada0100b6f354bf8d62032a39861fa8"},
+        {"index": 10, "title": "Appendix C. Review of Pre-Calculus*", "content_id": "edb091e636f85f5c9b25327bc9f8ab4d"},
+        {"index": 11, "title": "Solutions", "content_id": "264f65e5877c521a97a6fd5b9fdb5917", "source_id": "1d39a348-071f-4537-85b6-c98912458c3c-main-11-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "f86f312c28e5556192d9eded542ebb7e", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "fef1054935c65b85b3cb6cca43cadbbf", "coach_content": true},
+          {"title": "Errata Release Notes", "content_id": "3bf432d14e7959dcb5b79d4d7497201d", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "a16b0ca938e05561bee94f1c1bdd6179", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "8e937f0e50ac56f7b63db013a4fe31e7", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Calculus Volume 3", "subject": "Math", "cnx_id": "a31cd793-2162-4e9e-acb5-6e6bbd76a5fa", "content_id": "9c663e968b3e5e62b852ab1bd314e6be", "status": "keep",
+      "chapters_folder": {"title": "Calculus Volume 3", "content_id": "4b592e70635c5551afc033065c77f963"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "dc4587af18275c83ac814b37ff6d9e5c"},
+        {"index": 1, "title": "Chapter 1. Parametric Equations and Polar Coordinates", "content_id": "65e9af51e371583181329f6d004b8d5f"},
+        {"index": 2, "title": "Chapter 2. Vectors in Space", "content_id": "0e7112393f535a7088a6d1116836fb1e"},
+        {"index": 3, "title": "Chapter 3. Vector-Valued Functions", "content_id": "fde670c44efe562b9bcc15c2a444e55f"},
+        {"index": 4, "title": "Chapter 4. Differentiation of Functions of Several Variables", "content_id": "bf5ed8025b205758918b61ff6d0fef51"},
+        {"index": 5, "title": "Chapter 5. Multiple Integration", "content_id": "8428657a5dd752d68cdbb54bbe75430f"},
+        {"index": 6, "title": "Chapter 6. Vector Calculus", "content_id": "b36f9bde44f85738babd5d47a8054d17"},
+        {"index": 7, "title": "Chapter 7. Second-Order Differential Equations", "content_id": "b962e51cce465801bb53347a33a032c6"},
+        {"index": 8, "title": "Appendix A. Table of Integrals*", "content_id": "b54ffd45b8925a0b8bc8cab6173b8a76"},
+        {"index": 9, "title": "Appendix B. Table of Derivatives*", "content_id": "fada0100b6f354bf8d62032a39861fa8"},
+        {"index": 10, "title": "Appendix C. Review of Pre-Calculus*", "content_id": "edb091e636f85f5c9b25327bc9f8ab4d"},
+        {"index": 11, "title": "Solutions", "content_id": "249bfd18b024546b8d204c63e5b32297", "source_id": "a31cd793-2162-4e9e-acb5-6e6bbd76a5fa-main-11-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "7cd5d61114a0576a941e6b6ca39190d4", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "bd90e2cb28f254f5af0ccb2948844c85", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "dfb3c4f9ac5a5a878c05299e28f9e8fb", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "50dc06c4da1450db94778c148fb9332c", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Biology 2e", "subject": "Science", "cnx_id": "8d50a0af-948b-4204-a71d-4826cba765b8", "content_id": "30d26785e2835b408b4cf550237e098b", "status": "keep",
+      "chapters_folder": {"title": "Biology 2e", "content_id": "5039c845c20458b4abba35f438185e94"},
+      "chapters": [
+        {"index": 0, "title": "Chapter 10. Cell Reproduction", "content_id": "250dca70f5af5904a218e5fb0ce3ff26"},
+        {"index": 1, "title": "Chapter 11. Meiosis and Sexual Reproduction", "content_id": "b5ef53fb7ab2562a9169e5d78f6ad0d6"},
+        {"index": 2, "title": "Chapter 12. Mendel's Experiments and Heredity", "content_id": "9673d41b3a44569b96385f1e654adf02"},
+        {"index": 3, "title": "Chapter 13. Modern Understandings of Inheritance", "content_id": "491b3be5bd9557eaa74eb20991cc1ea4"},
+        {"index": 4, "title": "Chapter 14. DNA Structure and Function", "content_id": "ee0cac43627b50ac87ef08d9bc1bdae1"},
+        {"index": 5, "title": "Chapter 15. Genes and Proteins", "content_id": "807224b03643512ea1de930b216f725d"},
+        {"index": 6, "title": "Chapter 16. Gene Expression", "content_id": "010d0da1a5715ab3aa52219774b29c3d"},
+        {"index": 7, "title": "Chapter 17. Biotechnology and Genomics", "content_id": "f8080e045bd7583ab22c99b88691ff11"},
+        {"index": 8, "title": "Chapter 18. Evolution and the Origin of Species", "content_id": "8fa7f0f698865a8695a9cae10cba6972"},
+        {"index": 9, "title": "Chapter 19. The Evolution of Populations", "content_id": "426d983f82b05f2ab8f9efba51e957e1"},
+        {"index": 10, "title": "Chapter 20. Phylogenies and the History of Life", "content_id": "de945bc79f50590a80efac3149fbfd2f"},
+        {"index": 11, "title": "Chapter 21. Viruses", "content_id": "c09a283ebe205f9ba2aa474a082872da"},
+        {"index": 12, "title": "Chapter 22. Prokaryotes: Bacteria and Archaea", "content_id": "59ec2c7f298852a88db215ab620ba148"},
+        {"index": 13, "title": "Chapter 23. Protists", "content_id": "78c3f2d1a2c15a9cab0314e86c1180bf"},
+        {"index": 14, "title": "Chapter 24. Fungi", "content_id": "ad9054857fd5551684020675d68b9a07"},
+        {"index": 15, "title": "Chapter 25. Seedless Plants", "content_id": "3bb26ed33d2153ac9b09023c8b908c24"},
+        {"index": 16, "title": "Chapter 26. Seed Plants", "content_id": "e06994dd278555e78cabafe61eb513f0"},
+        {"index": 17, "title": "Chapter 27. Introduction to Animal Diversity", "content_id": "6e6721d8a6ad5f998b4cc6e62b0e4aca"},
+        {"index": 18, "title": "Chapter 28. Invertebrates", "content_id": "c1a24f6f502c59f99ce84558a94218c2"},
+        {"index": 19, "title": "Chapter 29. Vertebrates", "content_id": "aec254d834d05c09b410d49906b3ebc7"},
+        {"index": 20, "title": "Chapter 30. Plant Form and Physiology", "content_id": "6832919da8035019bfd5e1464587dcb3"},
+        {"index": 21, "title": "Chapter 31. Soil and Plant Nutrition", "content_id": "30f48a4f653b5aa99dad4471170da543"},
+        {"index": 22, "title": "Chapter 32. Plant Reproduction", "content_id": "b889648ad2fc561fb3948a96c884a3b2"},
+        {"index": 23, "title": "Chapter 33. The Animal Body: Basic Form and Function", "content_id": "31e6a8ec06c854c0919907760a55e6fb"},
+        {"index": 24, "title": "Chapter 34. Animal Nutrition and the Digestive System", "content_id": "3cc6c1e71fc55ecca8995ff51085d507"},
+        {"index": 25, "title": "Chapter 35. The Nervous System", "content_id": "8d3d975c278f5f6daf26318194a74700"},
+        {"index": 26, "title": "Chapter 36. Sensory Systems", "content_id": "d34963d91b03536eb99178c10f4ef29c"},
+        {"index": 27, "title": "Chapter 37. The Endocrine System", "content_id": "802460a3584757ca9f1ab30774f0f144"},
+        {"index": 28, "title": "Chapter 38. The Musculoskeletal System", "content_id": "093f71a40437568a8986296e4186e5e1"},
+        {"index": 29, "title": "Chapter 39. The Respiratory System", "content_id": "1ab38617e9cb5755bb809c5d8cb4011c"},
+        {"index": 30, "title": "Chapter 40. The Circulatory System", "content_id": "47e04a1add925e8ea16d60d286a4bfa0"},
+        {"index": 31, "title": "Chapter 41. Osmotic Regulation and Excretion", "content_id": "a1ada76690fa50b4af07e4b56ddd7070"},
+        {"index": 32, "title": "Chapter 42. The Immune System", "content_id": "af3f7a693376502493bbd6f067d90d19"},
+        {"index": 33, "title": "Chapter 43. Animal Reproduction and Development", "content_id": "79029fd588e75d318a837caa7cd936b5"},
+        {"index": 34, "title": "Chapter 44. Ecology and the Biosphere", "content_id": "d838cf2009bd56efa8469b6b56e75cda"},
+        {"index": 35, "title": "Chapter 45. Population and Community Ecology", "content_id": "1c6caa0aba7252e7b675d130d3225ff0"},
+        {"index": 36, "title": "Chapter 46. Ecosystems", "content_id": "61aa8a40bd675807876c6ed016c1c31f"},
+        {"index": 37, "title": "Chapter 47. Conservation Biology and Biodiversity", "content_id": "dfc14f87a6b351caa3b8dd50ad60158f"},
+        {"index": 38, "title": "Appendix A. The Periodic Table of Elements*", "content_id": "37492e43d44059cc8cb5d67cf34f66a1"},
+        {"index": 39, "title": "Appendix B. Geological Time*", "content_id": "68d657e74da65ae3a71bd38034fc44ed"},
+        {"index": 40, "title": "Appendix C. Measurements and the Metric System*", "content_id": "ca157af90da658508e57d2a25b2bb42c"},
+        {"index": 41, "title": "Solutions", "content_id": "22a03230388d5115bf96d278f9c44cc7"},
+        {"index": 42, "title": "Preface", "content_id": "6275c0ce8a4c5ca3a1b038dc6c661b65"},
+        {"index": 43, "title": "Chapter 1. The Study of Life", "content_id": "d51dd55f0177525eb9b13948077b6a5b"},
+        {"index": 44, "title": "Chapter 2. The Chemical Foundation of Life", "content_id": "a453b1cb86c356d287af50685b35369a"},
+        {"index": 45, "title": "Chapter 3. Biological Macromolecules", "content_id": "068aa1a13e45567facf538a0a09637d4"},
+        {"index": 46, "title": "Chapter 4. Cell Structure", "content_id": "313ade1eda2d597989f3f240ba19fb1b"},
+        {"index": 47, "title": "Chapter 5. Structure and Function of Plasma Membranes", "content_id": "b005076a475f584197feacbdd411e113"},
+        {"index": 48, "title": "Chapter 6. Metabolism", "content_id": "3e354fdfd1d6564c8d88a54d1559ac01"},
+        {"index": 49, "title": "Chapter 7. Cellular Respiration", "content_id": "a0b02f1ed8455973be03b9ce7766bf57"},
+        {"index": 50, "title": "Chapter 8. Photosynthesis", "content_id": "90d2edb6a10f5bcb90328421634c9921"},
+        {"index": 51, "title": "Chapter 9. Cell Communication", "content_id": "ab138cb664ec5e2da8b5307b8954bccf"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "ca5e2537c28d5360b6d278600079ad3a", "resources": [
+          {"title": "Biology Transition guide", "content_id": "9073af3f143d548ab3aab66e65e15015", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "465d55ebfa3a58fe88d9e065ce51d3ae", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "f00f4bb6a9d65b8ea657e65799f64620", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Concepts of Biology", "subject": "Science", "cnx_id": "b3c1e1d2-839c-42b0-a314-e119a8aafbdd", "content_id": "a836df4431e25435a629b1196af07db2", "status": "keep",
+      "chapters_folder": {"title": "Concepts of Biology", "content_id": "cac4dd5b96245debb8e92bc8a3e22a31"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "197379a6983e510ca515bf6adb749f6f"},
+        {"index": 1, "title": "Chapter 1. Introduction to Biology", "content_id": "26bc42bb12c550f0b546295a3ea4f5fd"},
+        {"index": 2, "title": "Chapter 2. Chemistry of Life", "content_id": "f64decbfe389537aae378f75a02cff3a"},
+        {"index": 3, "title": "Chapter 3. Cell Structure and Function", "content_id": "3d15a5276f7155c481e643c5452d2e7d"},
+        {"index": 4, "title": "Chapter 4. How Cells Obtain Energy", "content_id": "1ee64e6c6dea5ca3b18be568b503c0dd"},
+        {"index": 5, "title": "Chapter 5. Photosynthesis", "content_id": "5aa207a84148555e8c439fd76fdbc489"},
+        {"index": 6, "title": "Chapter 6. Reproduction at the Cellular Level", "content_id": "101989683da652dc8ba2f2eca3a1f8c9"},
+        {"index": 7, "title": "Chapter 7. The Cellular Basis of Inheritance", "content_id": "ee09e60f46725d23816c3a722e37f52e"},
+        {"index": 8, "title": "Chapter 8. Patterns of Inheritance", "content_id": "3e0104ba6c4a56ab8f7529cc1b457f2b"},
+        {"index": 9, "title": "Chapter 9. Molecular Biology", "content_id": "5ab8ad123715539eb0ec814cbe4a2af8"},
+        {"index": 10, "title": "Chapter 20. Ecosystems and the Biosphere", "content_id": "8f772d0002e55e14a0a0101fff37c3b3"},
+        {"index": 11, "title": "Chapter 21. Conservation and Biodiversity", "content_id": "71be16cdfe9d5c40ad3cae3932dd9f7c"},
+        {"index": 12, "title": "Appendix A. The Periodic Table of Elements*", "content_id": "5ebd0e2749e35730b4ab4b8483b81753"},
+        {"index": 13, "title": "Appendix B. Geological Time*", "content_id": "7dc8d5d8d1775983906d08f4306d070b"},
+        {"index": 14, "title": "Appendix C. Measurements and the Metric System*", "content_id": "ca4c7ecfa7c85209ab57f680796aa9ca"},
+        {"index": 15, "title": "Solutions", "content_id": "7ae170445a1a56b783cfe77ee49681d8"},
+        {"index": 16, "title": "Chapter 10. Biotechnology", "content_id": "f9ec5578da4c514b8514856059961b54"},
+        {"index": 17, "title": "Chapter 11. Evolution and Its Processes", "content_id": "da40f94ba9ed54828c6784fdc4620c00"},
+        {"index": 18, "title": "Chapter 12. Diversity of Life", "content_id": "69a452714b005ea08237cf99faaecd47"},
+        {"index": 19, "title": "Chapter 13. Diversity of Microbes, Fungi, and Protists", "content_id": "ce51f5128471536ba2f7ebbac818446f"},
+        {"index": 20, "title": "Chapter 14. Diversity of Plants", "content_id": "ef5932d44f3e5e1ebe4a1761b3e41f35"},
+        {"index": 21, "title": "Chapter 15. Diversity of Animals", "content_id": "ca16fca86b6d5ab7ac57f1ff37515109"},
+        {"index": 22, "title": "Chapter 16. The Body’s Systems", "content_id": "2b707539a7b252dd9662f3fa7dd781a4"},
+        {"index": 23, "title": "Chapter 17. The Immune System and Disease", "content_id": "e5262052db355083a9aa90204860c795"},
+        {"index": 24, "title": "Chapter 18. Animal Reproduction and Development", "content_id": "b21cccfc711e51758d466acdd54050ed"},
+        {"index": 25, "title": "Chapter 19. Population and Community Ecology", "content_id": "f3a4065dfaf1511fa40bbde87b317aed"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "8cb0b54a20475b45b85595e1cb0b8854", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "775c5646d5e8551684c5ea3d7ed014ef", "coach_content": true},
+          {"title": "Errata Release Notes", "content_id": "ec22d2e51eda55b0a6fab779b9e9a3f9", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "915d57d077695946b5a668448b9d5eb7", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "959443a7209750ea824b7182c69bf2e3", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Microbiology", "subject": "Science", "cnx_id": "e42bd376-624b-4c0f-972f-e0c57998e765", "content_id": "3d3e3b06eff85542803d7381491b6684", "status": "keep",
+      "chapters_folder": {"title": "Microbiology", "content_id": "512d6d817e1956179ce01671227113d4"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "e098bd1c98ad524990e01fad107bbd59"},
+        {"index": 1, "title": "Chapter 1. An Invisible World", "content_id": "77b4a6270d7555d6a4e8f81a6b4a9a8d"},
+        {"index": 2, "title": "Chapter 2. How We See the Invisible World", "content_id": "c0ad32dfb29c5d05a10f45fe71471e4e"},
+        {"index": 3, "title": "Chapter 3. The Cell", "content_id": "cecfb866d1825ce6bd2625f9ed6e71c2"},
+        {"index": 4, "title": "Chapter 4. Prokaryotic Diversity", "content_id": "412da57e2deb5eaaa3bc5a061381fcd9"},
+        {"index": 5, "title": "Chapter 5. The Eukaryotes of Microbiology", "content_id": "05f10ba3cd4153df86de4353b35f8376"},
+        {"index": 6, "title": "Chapter 6. Acellular Pathogens", "content_id": "c246cb42186951069e692357e9b7afcd"},
+        {"index": 7, "title": "Chapter 7. Microbial Biochemistry", "content_id": "1b29ef9f35eb5043a6bbd3e0d82b615a"},
+        {"index": 8, "title": "Chapter 8. Microbial Metabolism", "content_id": "3c12eb3b16ba5f07ad2f2530aba132bf"},
+        {"index": 9, "title": "Chapter 9. Microbial Growth", "content_id": "863d48a363a45295a57f0274a9a9756e"},
+        {"index": 10, "title": "Chapter 10. Biochemistry of the Genome", "content_id": "1745b1096cb65fcaa365eab2ada3c2fd"},
+        {"index": 11, "title": "Chapter 11. Mechanisms of Microbial Genetics", "content_id": "eff147010a985dbea1a41bcb025a2c61"},
+        {"index": 12, "title": "Chapter 12. Modern Applications of Microbial Genetics", "content_id": "ad85e6d9e5aa59c2827269f19830363d"},
+        {"index": 13, "title": "Chapter 13. Control of Microbial Growth", "content_id": "e78d7024f3e35219a4a07d06e5b0740b"},
+        {"index": 14, "title": "Chapter 14. Antimicrobial Drugs", "content_id": "671ac410f07657869ba76ee4351fb85a"},
+        {"index": 15, "title": "Chapter 15. Microbial Mechanisms of Pathogenicity", "content_id": "8c71f47c9873585b99116fd99d34a5ae"},
+        {"index": 16, "title": "Chapter 16. Disease and Epidemiology", "content_id": "a8612283048f52a0bf3b336c9ac44bfc"},
+        {"index": 17, "title": "Chapter 17. Innate Nonspecific Host Defenses", "content_id": "e4f22fd89c3f5a1f85e2ee7a8b925d2b"},
+        {"index": 18, "title": "Chapter 18. Adaptive Specific Host Defenses", "content_id": "43b7f934ee865453974778b4954d5521"},
+        {"index": 19, "title": "Chapter 19. Diseases of the Immune System", "content_id": "1f8aae46cd875deca10041b2dafb7016"},
+        {"index": 20, "title": "Chapter 20. Laboratory Analysis of the Immune Response", "content_id": "32006ecae5dc54cb9e96f493ea39ed74"},
+        {"index": 21, "title": "Chapter 21. Skin and Eye Infections", "content_id": "032b8ae0633b572d86071b1b733214a5"},
+        {"index": 22, "title": "Chapter 22. Respiratory System Infections", "content_id": "2b38e9273c0b551086f7e85c995b1411"},
+        {"index": 23, "title": "Chapter 23. Urogenital System Infections", "content_id": "eada6c8b717e5e11834876be5ce98f79"},
+        {"index": 24, "title": "Chapter 24. Digestive System Infections", "content_id": "ecfb6108157555b08194666e771f377c"},
+        {"index": 25, "title": "Chapter 25. Circulatory and Lymphatic System Infections", "content_id": "e8cba5c444485fd48833b1d322739f51"},
+        {"index": 26, "title": "Chapter 26. Nervous System Infections", "content_id": "61e9ccf5a1a35be0a903c207d24948eb"},
+        {"index": 27, "title": "Appendix A. Fundamentals of Physics and Chemistry Important to Microbiology*", "content_id": "0f508cef515059ec821db93aad2e0f22"},
+        {"index": 28, "title": "Appendix B. Mathematical Basics*", "content_id": "685b3ce6d58a5608b1c8d150d57a95c0"},
+        {"index": 29, "title": "Appendix C. Metabolic Pathways*", "content_id": "6d6c000f8ceb510b854415e54872e08e"},
+        {"index": 30, "title": "Appendix D. Taxonomy of Clinically Relevant Microorganisms*", "content_id": "95478206d878546cb13a9b3370f1aa30"},
+        {"index": 31, "title": "Appendix E. Glossary*", "content_id": "303c943a312a5229a6359acf17609576"},
+        {"index": 32, "title": "Solutions", "content_id": "e27735bc2fba5a1385995543671f861f", "source_id": "e42bd376-624b-4c0f-972f-e0c57998e765-main-32-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "5d2ce9ad134754069b7e4c218ccd7fb3", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "0922e940219a5cb9acc89be49108cd45", "coach_content": true},
+          {"title": "Errata Release Notes", "content_id": "1a90b5a9b91a59389a2df691c477541a", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "822d88ccbb185889aef52b60bba7cefc", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "1d5249aa804158c9956b3bc3cf0aac5a", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "University Physics Volume 1", "subject": "Science", "cnx_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d", "content_id": "3b6b56205e1454eba783074dc53a0e7e", "status": "keep",
+      "chapters_folder": {"title": "University Physics Volume 1", "content_id": "b8d116d53d4351b7bca63de70986db51"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "5c42cc0fa63e5c6eb0c52cfb34dbbbd9"},
+        {"index": 1, "title": "Chapter 1. Units and Measurement", "content_id": "25be3e2e44365861a10130e765472d2d"},
+        {"index": 2, "title": "Chapter 2. Vectors", "content_id": "c709525e117f5e0ba61943ab3879ded5"},
+        {"index": 3, "title": "Chapter 3. Motion Along a Straight Line", "content_id": "20447808078d577e822d1abdd3137dac"},
+        {"index": 4, "title": "Chapter 4. Motion in Two and Three Dimensions", "content_id": "f4dbea44643458e09843b84e3ec380a4"},
+        {"index": 5, "title": "Chapter 5. Newton's Laws of Motion", "content_id": "c1a1557157c15830abfe378565716b32"},
+        {"index": 6, "title": "Chapter 6. Applications of Newton's Laws", "content_id": "8e4db65d86c2555b82fa63689d5cc461"},
+        {"index": 7, "title": "Chapter 7. Work and Kinetic Energy", "content_id": "2cdd20e3dcda55b19d33e81512dfb78b"},
+        {"index": 8, "title": "Chapter 8. Potential Energy and Conservation of Energy", "content_id": "0d3c5fac444b5069b25b318701b1eee9"},
+        {"index": 9, "title": "Chapter 9. Linear Momentum and Collisions", "content_id": "cb575fc5a08955389c5307dbad073ebf"},
+        {"index": 10, "title": "Chapter 10. Fixed-Axis Rotation", "content_id": "c7eae89d97755ccab09472f7bf5ac509"},
+        {"index": 11, "title": "Chapter 11. Angular Momentum", "content_id": "f36f1ef5119f5673b3d56d7ba716d971"},
+        {"index": 12, "title": "Chapter 12. Static Equilibrium and Elasticity", "content_id": "30355ab5a6ab5ea697c9cf8e6affb21c", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-12-chapter-12.-static-equilibrium-and-elasticity"},
+        {"index": 13, "title": "Chapter 13. Gravitation", "content_id": "edf11311bd19596e86f0a09dd9f80ec1", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-13-chapter-13.-gravitation"},
+        {"index": 14, "title": "Chapter 14. Fluid Mechanics", "content_id": "82d0845fe5445d848e3fe74a04d6845f", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-14-chapter-14.-fluid-mechanics"},
+        {"index": 15, "title": "Chapter 15. Oscillations", "content_id": "4e636d1c206450d6907d55fe7f7bab14", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-15-chapter-15.-oscillations"},
+        {"index": 16, "title": "Chapter 16. Waves", "content_id": "dce914a546e75209b10c9ede3eb89d70", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-16-chapter-16.-waves"},
+        {"index": 17, "title": "Chapter 17. Sound", "content_id": "6e55a185d29f56eea5ccbf1435ad8148", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-17-chapter-17.-sound"},
+        {"index": 18, "title": "Appendix A. Units*", "content_id": "71ff5f12b5d950a7b1f41d431a9abd3f", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-18-appendix-a.-units*"},
+        {"index": 19, "title": "Appendix B. Conversion Factors*", "content_id": "ad5bb509ff9c5521b14dcaaf2767dc28", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-19-appendix-b.-conversion-factors*"},
+        {"index": 20, "title": "Appendix C. Fundamental Constants*", "content_id": "2d7225a2cf625c6eaa1662e10fc3de3d", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-20-appendix-c.-fundamental-constants*"},
+        {"index": 21, "title": "Appendix D. Astronomical Data*", "content_id": "c1d67c00e51f5156a4c223da0f68a30d", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-21-appendix-d.-astronomical-data*"},
+        {"index": 22, "title": "Appendix E. Mathematical Formulas*", "content_id": "9f4057a3fe4c5306aa01702644144e80", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-22-appendix-e.-mathematical-formulas*"},
+        {"index": 23, "title": "Appendix F. Chemistry*", "content_id": "9104ee9259a45e4481676dc501583aa5", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-23-appendix-f.-chemistry*"},
+        {"index": 24, "title": "Appendix G. The Greek Alphabet*", "content_id": "8393a5e187305ddc9d9b30c4304d365a", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-24-appendix-g.-the-greek-alphabet*"},
+        {"index": 25, "title": "Solutions", "content_id": "2eef73e9436e512199398b8f9d3206f3", "source_id": "d50f6e32-0fda-46ef-a362-9bd36ca7c97d-main-25-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "91b16cf1f2db512d981945a1dd5911d2", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "4f723a6accc25515ba12340d9417b164", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "36934c7fc56659a2b032a5132d0f94b8", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "c3717427efdf5ca5b1c009cdce481ed7", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "University Physics Volume 2", "subject": "Science", "cnx_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e", "content_id": "54fd94b227985f90ba701d5afc1d9a2a", "status": "keep",
+      "chapters_folder": {"title": "University Physics Volume 2", "content_id": "e9fe7be0aa49548da5945dae4da79da0"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "5c42cc0fa63e5c6eb0c52cfb34dbbbd9"},
+        {"index": 1, "title": "Chapter 1. Temperature and Heat", "content_id": "8f50e176c7a45651a68dce5264265d91"},
+        {"index": 2, "title": "Chapter 2. The Kinetic Theory of Gases", "content_id": "2baa11f3999b5e96bbba29361067097a"},
+        {"index": 3, "title": "Chapter 3. The First Law of Thermodynamics", "content_id": "44681a61036c5e40b72323065b8eed40"},
+        {"index": 4, "title": "Chapter 4. The Second Law of Thermodynamics", "content_id": "8b394aadbc1c5260bad0ce8d8c427d6b"},
+        {"index": 5, "title": "Chapter 5. Electric Charges and Fields", "content_id": "729352e9309a514b9c1eec7be80e8741"},
+        {"index": 6, "title": "Chapter 6. Gauss's Law", "content_id": "47a7360afd645318a8b9d17ac0a3cd49"},
+        {"index": 7, "title": "Chapter 7. Electric Potential", "content_id": "c1051f549c695b548084a64de8735f9a"},
+        {"index": 8, "title": "Chapter 8. Capacitance", "content_id": "21a66dde4b805a9aa70a37d9d4aa94f8"},
+        {"index": 9, "title": "Chapter 9. Current and Resistance", "content_id": "b39fa7c60e8156f2bd9b4a2e009c9900"},
+        {"index": 10, "title": "Chapter 10. Direct-Current Circuits", "content_id": "e48f8e9abdd55d90b9579ad8cdf41abb"},
+        {"index": 11, "title": "Chapter 11. Magnetic Forces and Fields", "content_id": "1dbab06df12c54f6b12f237d2b38a51e"},
+        {"index": 12, "title": "Chapter 12. Sources of Magnetic Fields", "content_id": "4119f1aa778556c49219083de1ddf3bf", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-12-chapter-12.-sources-of-magnetic-fields"},
+        {"index": 13, "title": "Chapter 13. Electromagnetic Induction", "content_id": "f9da9d913d2755ac96db4e3c10ba6558", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-13-chapter-13.-electromagnetic-induction"},
+        {"index": 14, "title": "Chapter 14. Inductance", "content_id": "672b00ff77575f7989e454ac787a40b3", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-14-chapter-14.-inductance"},
+        {"index": 15, "title": "Chapter 15. Alternating-Current Circuits", "content_id": "0d1969787d9f59a1bf574d024a392de5", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-15-chapter-15.-alternating-current-circuits"},
+        {"index": 16, "title": "Chapter 16. Electromagnetic Waves", "content_id": "c71fc35fd6805f8eafc306aa52531830", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-16-chapter-16.-electromagnetic-waves"},
+        {"index": 17, "title": "Appendix A. Units*", "content_id": "13fdb4c386695af389be57ca200be798", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-17-appendix-a.-units*"},
+        {"index": 18, "title": "Appendix B. Conversion Factors*", "content_id": "91fe65ee52525f5bbfe983ae1b6ba872", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-18-appendix-b.-conversion-factors*"},
+        {"index": 19, "title": "Appendix C. Fundamental Constants*", "content_id": "5a61ef0f86155a169a67e5557886c4eb", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-19-appendix-c.-fundamental-constants*"},
+        {"index": 20, "title": "Appendix D. Astronomical Data*", "content_id": "d0cb9eafc007523da5ccde5661ce9304", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-20-appendix-d.-astronomical-data*"},
+        {"index": 21, "title": "Appendix E. Mathematical Formulas*", "content_id": "66367c9e12d85b908d011fa08cb85b6b", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-21-appendix-e.-mathematical-formulas*"},
+        {"index": 22, "title": "Appendix F. Chemistry*", "content_id": "22889fa0dc9d583b8983e59a98ef0a3e", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-22-appendix-f.-chemistry*"},
+        {"index": 23, "title": "Appendix G. The Greek Alphabet*", "content_id": "529305e838d4556c97396eb197a1894a", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-23-appendix-g.-the-greek-alphabet*"},
+        {"index": 24, "title": "Solutions", "content_id": "28ac0ae5be345ea3b89c604bbb2efd1d", "source_id": "7a0f9770-1c44-4acd-9920-1cd9a99f2a1e-main-24-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "c0c61daa1884534ba00def30e9bae0f8", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "0a25d64e0abd5b1287c877b8decadb94", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "9ac1da034f5452c89849bc71845a49ed", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "678187c262ee5e9c9e15f29c26c6bcf4", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "University Physics Volume 3", "subject": "Science", "cnx_id": "af275420-6050-4707-995c-57b9cc13c358", "content_id": "079162c54a3958b1b598719acf12a2a3", "status": "keep",
+      "chapters_folder": {"title": "University Physics Volume 3", "content_id": "61975055a3345f2d93e1efa880eb7e4f"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "5c42cc0fa63e5c6eb0c52cfb34dbbbd9"},
+        {"index": 1, "title": "Chapter 1. The Nature of Light", "content_id": "67cbdad5174058cfb4cba1033cb9b074"},
+        {"index": 2, "title": "Chapter 2. Geometric Optics and Image Formation", "content_id": "9f503d522ce756b98edc79c53609ed27"},
+        {"index": 3, "title": "Chapter 3. Interference", "content_id": "aae91fa00f9c57f08e759c53f2964776"},
+        {"index": 4, "title": "Chapter 4. Diffraction", "content_id": "6d3f5b5b536751f39a0b73c37aac5514"},
+        {"index": 5, "title": "Chapter 5. Relativity", "content_id": "1a6a50989f87590ca781daac08941432"},
+        {"index": 6, "title": "Chapter 6. Photons and Matter Waves", "content_id": "8fe8184394ab5918b710db4fdba51790"},
+        {"index": 7, "title": "Chapter 7. Quantum Mechanics", "content_id": "9f7c669a304e587887de463d2092b806"},
+        {"index": 8, "title": "Chapter 8. Atomic Structure", "content_id": "e5d1174679d35d418783712efe0d94d9"},
+        {"index": 9, "title": "Chapter 9. Condensed Matter Physics", "content_id": "746be40416b55eac9ba788cd3b097a0e"},
+        {"index": 10, "title": "Chapter 10. Nuclear Physics", "content_id": "b56f8df6c7f9536f804f74dfbe879b3b"},
+        {"index": 11, "title": "Chapter 11. Particle Physics and Cosmology", "content_id": "b30e5cfc4d5c5952978bebb12b1fdc76"},
+        {"index": 12, "title": "Appendix A. Units*", "content_id": "d944f7d3e51a59e69b1b58a87d6daa60", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-12-appendix-a.-units*"},
+        {"index": 13, "title": "Appendix B. Conversion Factors*", "content_id": "29b59b82b0cd5917a30d3356902528ce", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-13-appendix-b.-conversion-factors*"},
+        {"index": 14, "title": "Appendix C. Fundamental Constants*", "content_id": "20888396add1545382933f5e4fb58c1e", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-14-appendix-c.-fundamental-constants*"},
+        {"index": 15, "title": "Appendix D. Astronomical Data*", "content_id": "93f2f04d13ae513b87f0e39c6ef73a68", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-15-appendix-d.-astronomical-data*"},
+        {"index": 16, "title": "Appendix E. Mathematical Formulas*", "content_id": "55edac0f6ab354f8b0cff60223051391", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-16-appendix-e.-mathematical-formulas*"},
+        {"index": 17, "title": "Appendix F. Chemistry*", "content_id": "d113d0dc61805a769f611b52b094e229", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-17-appendix-f.-chemistry*"},
+        {"index": 18, "title": "Appendix G. The Greek Alphabet*", "content_id": "04fe9be4b9c658598cd4316a282774d3", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-18-appendix-g.-the-greek-alphabet*"},
+        {"index": 19, "title": "Solutions", "content_id": "cb86228db99d5b8e8ae405f33f74c1d4", "source_id": "af275420-6050-4707-995c-57b9cc13c358-main-19-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "50cda1459f375fc9ae9261e759b965c6", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "23a94785f3bb5277b9a2066e058e9ea7", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "d22e65565a075884a905ac3ff0c19d2e", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "5c5e55d02f29535f91ffdf688fd600c5", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Principles of Macroeconomics for AP® Courses", "subject": "Social Sciences", "cnx_id": "33076054-ec1d-4417-8824-ce354efe42d0", "content_id": "80f93c0a085a582dbd2a35f26b361ddc", "status": "keep_retired",
+      "chapters_folder": {"title": "Principles of Macroeconomics for AP® Courses", "content_id": "dd374cc21cfe535f9615b32079d663f5"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "18374a4735da504a9f2a6b8baa6ba48b"},
+        {"index": 1, "title": "Chapter 1. Welcome to Economics!", "content_id": "d91df5a743045d148ef6c411c2f79b4c"},
+        {"index": 2, "title": "Chapter 2. Choice in a World of Scarcity", "content_id": "5efaa6a69c525740b291af593d3f98e5"},
+        {"index": 3, "title": "Chapter 3. Demand and Supply", "content_id": "b06660cadcb05df1a31230b30679e674"},
+        {"index": 4, "title": "Chapter 4. Labor and Financial Markets", "content_id": "1e975b3377915b669ad30dbc90ce8210"},
+        {"index": 5, "title": "Chapter 5. The Macroeconomic Perspective", "content_id": "b330ed1f1a925a8397095ee43edd638b"},
+        {"index": 6, "title": "Chapter 6. Economic Growth", "content_id": "47fe6641aeae5035a7a4dbf1e7e9e50b"},
+        {"index": 7, "title": "Chapter 7. Unemployment", "content_id": "20d7ebff14c25383bf67414808f8648b"},
+        {"index": 8, "title": "Chapter 8. Inflation", "content_id": "4242ab183cb45aa79471dc8e844f121c"},
+        {"index": 9, "title": "Chapter 9. The International Trade and Capital Flows", "content_id": "14a06ee817345278bf53bc75f87be154"},
+        {"index": 10, "title": "Chapter 10. The Aggregate Demand/Aggregate Supply Model", "content_id": "8187761a0c0b52ccaf9de7b875db4403"},
+        {"index": 11, "title": "Chapter 11. The Keynesian Perspective", "content_id": "accce8cdaa3b58f4966cb03ee12eb1f5"},
+        {"index": 12, "title": "Chapter 12. The Neoclassical Perspective", "content_id": "3506cce75177529ba88f41e50a2fe5f6"},
+        {"index": 13, "title": "Chapter 13. Money and Banking", "content_id": "d1492a7277735980ac7ee6021812b885"},
+        {"index": 14, "title": "Chapter 14. Monetary Policy and Bank Regulation", "content_id": "90ff4601cdd65a6195ac58983f9e0f6d"},
+        {"index": 15, "title": "Chapter 15. Exchange Rates and International Capital Flows", "content_id": "b1c3fb2c5cca5cd0aee6d3e2866d8194"},
+        {"index": 16, "title": "Chapter 16. Government Budgets and Fiscal Policy", "content_id": "2f688f2936e75ebb911d0473ddfa448e"},
+        {"index": 17, "title": "Chapter 17. The Impacts of Government Borrowing", "content_id": "57804a32cdb85aafa65469851015081f"},
+        {"index": 18, "title": "Chapter 18. Macroeconomic Policy Around the World", "content_id": "ff88134de274539a8990071c5ec2bdf6"},
+        {"index": 19, "title": "Appendix A. The Use of Mathematics in Principles of Economics*", "content_id": "456257657f785afc8f39c28be5a0f10e"},
+        {"index": 20, "title": "Appendix B. Indifference Curves*", "content_id": "7556ef7559c055528b287a3bd1b8d4e3"},
+        {"index": 21, "title": "Appendix C. Present Discounted Value*", "content_id": "a3e8d754258b564a9bb5914bdec26d11"},
+        {"index": 22, "title": "Solutions", "content_id": "900f95039b8c5f419dba62db722311bd", "source_id": "33076054-ec1d-4417-8824-ce354efe42d0-main-22-solutions"},
+        {"index": 23, "title": "References", "content_id": "dda2b51122715e8b880873c32b6ab609", "source_id": "33076054-ec1d-4417-8824-ce354efe42d0-main-23-references"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "72cb279897945a27860469000b5691c8", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "8223f0cab82a5e99be5888f2a8df3e44", "coach_content": true},
+          {"title": "Errata Release Notes", "content_id": "c67bc09c81c156d2b741b92f9f765205", "coach_content": true}
+        ]}
+      ]
+    },
+    {
+      "title": "Principles of Microeconomics for AP® Courses", "subject": "Social Sciences", "cnx_id": "ca344e2d-6731-43cd-b851-a7b3aa0b37aa", "content_id": "d7397ca6cc39580a82a74f02c6f894e7", "status": "keep_retired",
+      "chapters_folder": {"title": "Principles of Microeconomics for AP® Courses", "content_id": "631ccae21ccd5b1aa1574692182c954f"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "5d30b2476a055840a3866ab559f3dedb"},
+        {"index": 1, "title": "Chapter 1. Welcome to Economics!", "content_id": "adf856cd0f7c5c919b01efdc7bb6ed73"},
+        {"index": 2, "title": "Chapter 2. Choice in a World of Scarcity", "content_id": "f7000346e2765e5c9481f2207164ffe9"},
+        {"index": 3, "title": "Chapter 3. Demand and Supply", "content_id": "1c2502d6c1dd5419b90ef90b0bb8c14a"},
+        {"index": 4, "title": "Chapter 4. Labor and Financial Markets", "content_id": "ee150408b5b957c2b25fc6b9a663b735"},
+        {"index": 5, "title": "Chapter 5. Elasticity", "content_id": "d2d6d1ceeea65bdeb5296de76cbc04db"},
+        {"index": 6, "title": "Chapter 6. Consumer Choices", "content_id": "6e495bb03a7158e59134b331e689ef0a"},
+        {"index": 7, "title": "Chapter 7. Cost and Industry Structure", "content_id": "a55f9d62dd1957b7a303b5c1c3895a25"},
+        {"index": 8, "title": "Chapter 8. Perfect Competition", "content_id": "c6119857e34e564090b6ae57713f9307"},
+        {"index": 9, "title": "Chapter 9. Monopoly", "content_id": "ed32cd32c9eb55d6a44dd2b978578e81"},
+        {"index": 10, "title": "Chapter 10. Monopolistic Competition and Oligopoly", "content_id": "284af8f93a0d5ebea1c0cf880b5093f4"},
+        {"index": 11, "title": "Chapter 11. Monopoly and Antitrust Policy", "content_id": "41339d1ecac658da8b81c7ec010210d6"},
+        {"index": 12, "title": "Chapter 12. Environmental Protection and Negative Externalities", "content_id": "3af03e301a9752acaeaff56e894d98dd"},
+        {"index": 13, "title": "Chapter 13. Positive Externalitites and Public Goods", "content_id": "914c2220089052dd9fcabbfec6995b73"},
+        {"index": 14, "title": "Chapter 14. Poverty and Economic Inequality", "content_id": "5ec243c9ec575d98aa3d44cf226e8d2d"},
+        {"index": 15, "title": "Chapter 15. Issues in Labor Markets: Unions, Discrimination, Immigration", "content_id": "332c11a6f11656a58abfcc21afb8bb8b"},
+        {"index": 16, "title": "Chapter 16. Information, Risk, and Insurance", "content_id": "b4fec1be9e1f5b4fa697e6e9896b98da"},
+        {"index": 17, "title": "Chapter 17. Financial Markets", "content_id": "d40999c6c9895c54a76cdf484237ad05"},
+        {"index": 18, "title": "Chapter 18. Public Economy", "content_id": "2a3b5fbbb6455cba9ea2a1ef456663fb"},
+        {"index": 19, "title": "Chapter 19. International Trade", "content_id": "6cc87e7d0b0c59839146a75717006052"},
+        {"index": 20, "title": "Chapter 20. Globalization and Protectionism", "content_id": "b002021e620d5d18b1ab1604f70f79d2"},
+        {"index": 21, "title": "Appendix A. The Use of Mathematics in Principles of Economics*", "content_id": "456257657f785afc8f39c28be5a0f10e"},
+        {"index": 22, "title": "Appendix B. Indifference Curves*", "content_id": "7556ef7559c055528b287a3bd1b8d4e3"},
+        {"index": 23, "title": "Appendix C. Present Discounted Value*", "content_id": "a3e8d754258b564a9bb5914bdec26d11"},
+        {"index": 24, "title": "Solutions", "content_id": "e5e7d724be2b5e379937c96264c7c0c1", "source_id": "ca344e2d-6731-43cd-b851-a7b3aa0b37aa-main-24-solutions"},
+        {"index": 25, "title": "References", "content_id": "f3d8950103b259b79d2afe2814629f13", "source_id": "ca344e2d-6731-43cd-b851-a7b3aa0b37aa-main-25-references"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "2595bda237405da086233744166c91a0", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "836d6fcdd2c45b0086848d8a4b818e5c", "coach_content": true},
+          {"title": "Errata Release Notes", "content_id": "2f4aadb313c751bdae6a8c378684743a", "coach_content": true}
+        ]}
+      ]
+    },
+    {
+      "title": "Principles of Macroeconomics for AP® Courses 2e", "subject": "Social Sciences", "cnx_id": "9117cf8c-a8a3-4875-8361-9cb0f1fc9362", "content_id": "db9ca36b0efc5ffd99b2d3d2cfb632a4", "status": "keep_retired",
+      "chapters_folder": {"title": "Principles of Macroeconomics for AP® Courses 2e", "content_id": "4730f3a6a9bb5eddaef7cd36920bc516"},
+      "chapters": [
+        {"index": 0, "title": "Principles of Macroeconomics for AP® Courses 2e", "content_id": "fff6f9568f005092a839fe1752fbdced"},
+        {"index": 1, "title": "Preface", "content_id": "437e35e81f1954f4ad9b04b88c91dee8"},
+        {"index": 2, "title": "Chapter 1. Welcome to Economics!", "content_id": "e2981f52b431508f8bbab870c86cf38c"},
+        {"index": 3, "title": "Chapter 2. Choice in a World of Scarcity", "content_id": "bf15af848f365fdba7a419c665247215"},
+        {"index": 4, "title": "Chapter 3. Demand and Supply", "content_id": "e6cd5015e0f9577db72fd5f67ed19bdf"},
+        {"index": 5, "title": "Chapter 4. Labor and Financial Markets", "content_id": "84358d19c9b45cb194a45093b278338d"},
+        {"index": 6, "title": "Chapter 5. The Macroeconomic Perspective", "content_id": "9e8ef821ba66588c87bfd831902c66af"},
+        {"index": 7, "title": "Chapter 6. Economic Growth", "content_id": "4e9d800e0c1856848b85ba95e7d98620"},
+        {"index": 8, "title": "Chapter 7. Unemployment", "content_id": "6cbb99e49ca55026ac53ae55bd75c846"},
+        {"index": 9, "title": "Chapter 8. Inflation", "content_id": "db6b06c09b2b5b9aabd9b84bc36c81ca"},
+        {"index": 10, "title": "Chapter 9. The International Trade and Capital Flows", "content_id": "1a161eaffb26553d903ceb926e2e7686"},
+        {"index": 11, "title": "Chapter 10. The Aggregate Demand/Aggregate Supply Model", "content_id": "9bfa0939be48510eba712486e1908d7e"},
+        {"index": 12, "title": "Chapter 11. The Keynesian Perspective", "content_id": "b051413969b95d0ca0c62b15dd3be0a7"},
+        {"index": 13, "title": "Chapter 12. The Neoclassical Perspective", "content_id": "6b1b842f9adc5dffa96fd45a662aa758"},
+        {"index": 14, "title": "Chapter 13. Money and Banking", "content_id": "a7233c67545b55fbaf542b89acad22df"},
+        {"index": 15, "title": "Chapter 14. Monetary Policy and Bank Regulation", "content_id": "caecd7a166c2510caa0c08af3d238397"},
+        {"index": 16, "title": "Chapter 15. Exchange Rates and International Capital Flows", "content_id": "18984aa058015d5abe4dfaf18b9cca37"},
+        {"index": 17, "title": "Chapter 16. Government Budgets and Fiscal Policy", "content_id": "dfc447e40d755ef09c4e7ce20a050fba"},
+        {"index": 18, "title": "Chapter 17. The Impacts of Government Borrowing", "content_id": "c5e8b7042f895d17bbc03eb3ca58a068"},
+        {"index": 19, "title": "Chapter 18. Macroeconomic Policy Around the World", "content_id": "9606b0b3fc4e5fadbac2b87532c88826"},
+        {"index": 20, "title": "Appendix A. The Use of Mathematics in Principles of Economics*", "content_id": "c66483d4747d5a2c8bc5612d181ef647"},
+        {"index": 21, "title": "Appendix B. Indifference Curves*", "content_id": "78bf5ce95b4f572bb8b6aacdc280e5b9"},
+        {"index": 22, "title": "Appendix C. Present Discounted Value*", "content_id": "97988b5f204f5d04af0da500448bcd1b", "source_id": "9117cf8c-a8a3-4875-8361-9cb0f1fc9362-main-22-appendix-c.-present-discounted-value*"},
+        {"index": 23, "title": "Solutions", "content_id": "5a28e42e05615d318f615004d993fcb4", "source_id": "9117cf8c-a8a3-4875-8361-9cb0f1fc9362-main-23-solutions"},
+        {"index": 24, "title": "References", "content_id": "89fa64aa7a0552fcb81349aa7605695c", "source_id": "9117cf8c-a8a3-4875-8361-9cb0f1fc9362-main-24-references"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "da940f84e3865f838ea5b5f1669abe0a", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "21c7ab97d35e5cff9681c98410aca9ac", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "cc41b96371b0570b979dd3afd2c10ebc", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "4a2bcf2f4de65cf0977d2f238e6fbe25", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "Principles of Microeconomics for AP® Courses 2e", "subject": "Social Sciences", "cnx_id": "636cbfd9-4e37-4575-83ab-9dec9029ca4e", "content_id": "f314d586a2515bbe82064e42ae37cd79", "status": "keep_retired",
+      "chapters_folder": {"title": "Principles of Microeconomics for AP® Courses 2e", "content_id": "11ec7069213a510bade285c9232e8c1f"},
+      "chapters": [
+        {"index": 0, "title": "Principles of Microeconomics for AP® Courses 2e", "content_id": "69762946a711513eba6e474e7193724c"},
+        {"index": 1, "title": "Preface", "content_id": "d91acd6f24fa51168a3eb429d24214aa"},
+        {"index": 2, "title": "Chapter 1. Welcome to Economics!", "content_id": "008af9443f6b5146ba15a5d282336a75"},
+        {"index": 3, "title": "Chapter 2. Choice in a World of Scarcity", "content_id": "b5938b47040c5437a957b87302b7fc24"},
+        {"index": 4, "title": "Chapter 3. Demand and Supply", "content_id": "2213b203d8be5e6fb269ab78882d88c8"},
+        {"index": 5, "title": "Chapter 4. Labor and Financial Markets", "content_id": "b32d523530845997adf96fe5327d233c"},
+        {"index": 6, "title": "Chapter 5. Elasticity", "content_id": "8abcaa59e4895753b3f8325db12bbde6"},
+        {"index": 7, "title": "Chapter 6. Consumer Choices", "content_id": "10159c52207b581f9190469f7bf58373"},
+        {"index": 8, "title": "Chapter 7. Production, Costs and Industry Structure", "content_id": "212d4cadfbdc575da70b7d85f8207f88"},
+        {"index": 9, "title": "Chapter 8. Perfect Competition", "content_id": "21f2255c3be158f6ad93e1e9cb6d3b57"},
+        {"index": 10, "title": "Chapter 9. Monopoly", "content_id": "6c03f23fd3b85e7b9f6f613b04827fd1"},
+        {"index": 11, "title": "Chapter 10. Monopolistic Competition and Oligopoly", "content_id": "7ab56ef94b2a5d468846e5ff8e9b90a8"},
+        {"index": 12, "title": "Chapter 11. Monopoly and Antitrust Policy", "content_id": "38a72da118695c62b091bdebc9e3bc30"},
+        {"index": 13, "title": "Chapter 12. Environmental Protection and Negative Externalities", "content_id": "0e02aec6b2445737b16dfd101b8e42d7"},
+        {"index": 14, "title": "Chapter 13. Positive Externalities and Public Goods", "content_id": "a10be93df398528ca049c7dca4de858c"},
+        {"index": 15, "title": "Chapter 14. Poverty and Economic Inequality", "content_id": "93ad8cc32084578f9582dbdc7cffc4ab"},
+        {"index": 16, "title": "Chapter 15. Labor Markets and Income", "content_id": "0293436db1b0590d80da09a23f971510"},
+        {"index": 17, "title": "Chapter 16. Information, Risk, and Insurance", "content_id": "2a3bc36b5a7759789923ab7ba6364f1a"},
+        {"index": 18, "title": "Chapter 17. Financial Markets", "content_id": "64de387dcbd052dfa4cc482ded851f41"},
+        {"index": 19, "title": "Chapter 18. Public Economy", "content_id": "baf87e81ad3951f9b27e1dc2079e4639"},
+        {"index": 20, "title": "Chapter 19. International Trade", "content_id": "320762a0b0dd5faf886a00bb6d456ae1"},
+        {"index": 21, "title": "Chapter 20. Globalization and Protectionism", "content_id": "3bd3b9060e015ab09c101c133450fd8f"},
+        {"index": 22, "title": "Appendix A. The Use of Mathematics in Principles of Economics*", "content_id": "c66483d4747d5a2c8bc5612d181ef647"},
+        {"index": 23, "title": "Appendix B. Indifference Curves*", "content_id": "78bf5ce95b4f572bb8b6aacdc280e5b9"},
+        {"index": 24, "title": "Appendix C. Present Discounted Value*", "content_id": "0bd7e82d1aaf5347b291ae246d60c21c", "source_id": "636cbfd9-4e37-4575-83ab-9dec9029ca4e-main-24-appendix-c.-present-discounted-value*"},
+        {"index": 25, "title": "Solutions", "content_id": "4ce8d22086c85a13b0dda05ecec748ca", "source_id": "636cbfd9-4e37-4575-83ab-9dec9029ca4e-main-25-solutions"},
+        {"index": 26, "title": "References", "content_id": "c5eb09cc21a35328aedd06c838d50327", "source_id": "636cbfd9-4e37-4575-83ab-9dec9029ca4e-main-26-references"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "b257f54e7c2a5cc4b9154c582e4b6a2e", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "c3a2e0e474795f18bc60eb3ddf1f9ebc", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "18d114c58c125eccaf41591770fd19d4", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "d287708fc811559aa35ad626454db44c", "coach_content": false}
+        ]}
+      ]
+    },
+    {
+      "title": "U.S. History", "subject": "Humanities", "cnx_id": "a7ba2fb8-8925-4987-b182-5f4429d48daa", "content_id": "cb16d4b73896549793a3a0cc2160eae9", "status": "keep",
+      "chapters_folder": {"title": "U.S. History", "content_id": "1598ad15655057fd9f6a82a8817c7463"},
+      "chapters": [
+        {"index": 0, "title": "Preface", "content_id": "f6d752a5a1dc5873bd4f0f2519d28b44"},
+        {"index": 1, "title": "Chapter 1. The Americas, Europe, and Africa Before 1492", "content_id": "560cc12b2abd5b23bf5cfab2c17603fd"},
+        {"index": 2, "title": "Chapter 2. Early Globalization: The Atlantic World, 1492–1650", "content_id": "f4ef3b8c100d522b812e7a23477eeb42"},
+        {"index": 3, "title": "Chapter 3. Creating New Social Orders: Colonial Societies, 1500–1700", "content_id": "2c8a0b2d14ce5c799bf4758f4555012b"},
+        {"index": 4, "title": "Chapter 4. Rule Britannia! The English Empire, 1660–1763", "content_id": "99580dda0aff5324912520f3017c16f8"},
+        {"index": 5, "title": "Chapter 5. Imperial Reforms and Colonial Protests, 1763-1774", "content_id": "530b4aebc8645154abf634201716a3eb"},
+        {"index": 6, "title": "Chapter 6. America's War for Independence, 1775-1783", "content_id": "8571be0bb8f15da3a0636396e18f558a"},
+        {"index": 7, "title": "Chapter 7. Creating Republican Governments, 1776–1790", "content_id": "e95ef27ccb235672addbabefae1a66a5"},
+        {"index": 8, "title": "Chapter 8. Growing Pains: The New Republic, 1790–1820", "content_id": "6074d037a86f5e28a00d221477cca089"},
+        {"index": 9, "title": "Chapter 9. Industrial Transformation in the North, 1800–1850", "content_id": "700cc15ed7d75597974337aa64a322bc"},
+        {"index": 10, "title": "Chapter 10. Jacksonian Democracy, 1820–1840", "content_id": "559f3a35da56561c8bbe4b0b957c743b"},
+        {"index": 11, "title": "Chapter 11. A Nation on the Move: Westward Expansion, 1800–1860", "content_id": "ee470ce1f01d5f29837d35ef1ff08516"},
+        {"index": 12, "title": "Chapter 12. Cotton is King: The Antebellum South, 1800–1860", "content_id": "f44e4565e99c51a2a44bbf1f6e58bb39"},
+        {"index": 13, "title": "Chapter 13. Antebellum Idealism and Reform Impulses, 1820–1860", "content_id": "ce56678df1fe5e53aeeb5e27b93e9281"},
+        {"index": 14, "title": "Chapter 14. Troubled Times: the Tumultuous 1850s", "content_id": "1f46cf32302159efaa607834bfe6da2e"},
+        {"index": 15, "title": "Chapter 15. The Civil War, 1860–1865", "content_id": "17174ba99a9253939bdb7d840454f724"},
+        {"index": 16, "title": "Chapter 16. The Era of Reconstruction, 1865–1877", "content_id": "465d1a92d7085a2a897e5c42d0254f06"},
+        {"index": 17, "title": "Chapter 17. Go West Young Man! Westward Expansion, 1840-1900", "content_id": "1b06bb1cdcf85cc79f64845ddeaab4fd"},
+        {"index": 18, "title": "Chapter 18. Industrialization and the Rise of Big Business, 1870-1900", "content_id": "32c1dd41a2655fb2a0f81f0c70fc73bc"},
+        {"index": 19, "title": "Chapter 19. The Growing Pains of Urbanization, 1870-1900", "content_id": "e36fa3b7610c599fb99c3b8e39b474e0"},
+        {"index": 20, "title": "Chapter 20. Politics in the Gilded Age, 1870-1900", "content_id": "cd57eb1375115d42bb3c9be43558b99d"},
+        {"index": 21, "title": "Chapter 21. Leading the Way: The Progressive Movement, 1890-1920", "content_id": "5bd70ffc7af95086b755e794e8b3830e"},
+        {"index": 22, "title": "Chapter 22. Age of Empire: American Foreign Policy, 1890-1914", "content_id": "0be9056c1ba95d178af8747fbb57984a"},
+        {"index": 23, "title": "Chapter 23. Americans and the Great War, 1914-1919", "content_id": "3d06ba550654598bb862d0c366e8c6e5"},
+        {"index": 24, "title": "Chapter 24. The Jazz Age: Redefining the Nation, 1919-1929", "content_id": "fdb66b776b925c529d684535f3e813bd"},
+        {"index": 25, "title": "Chapter 25. Brother, Can You Spare a Dime? The Great Depression, 1929-1932", "content_id": "7a2e3c9e8fe853268b1e76bc05e3910f"},
+        {"index": 26, "title": "Chapter 26. Franklin Roosevelt and the New Deal, 1932-1941", "content_id": "8f071b8aac105daab94e418fea6232bd"},
+        {"index": 27, "title": "Chapter 27. Fighting the Good Fight in World War II, 1941-1945", "content_id": "5c8668773ac3540ba145057064817742"},
+        {"index": 28, "title": "Chapter 28. Post-War Prosperity and Cold War Fears, 1945-1960", "content_id": "674f0713a6925780a07b4e9275bf1ada"},
+        {"index": 29, "title": "Chapter 29. Contesting Futures: America in the 1960s", "content_id": "49d17239f53256058b20d1b51fe8825c"},
+        {"index": 30, "title": "Chapter 30. Political Storms at Home and Abroad, 1968-1980", "content_id": "4cbab492a8875a4f8b5928c889d55eb8"},
+        {"index": 31, "title": "Chapter 31. From Cold War to Culture Wars, 1980-2000", "content_id": "4c05903162495cbaa2ea2476c6da0b8d"},
+        {"index": 32, "title": "Chapter 32. The Challenges of the Twenty-First Century", "content_id": "8e086bb98d0d5a0c8373db6237dcee7e"},
+        {"index": 33, "title": "Appendix A. The Declaration of Independence*", "content_id": "73ea0d243c7c5f86921038740e5df538"},
+        {"index": 34, "title": "Appendix B. The Constitution of the United States*", "content_id": "35266e9a22145cfab5879ddb1b8e7733"},
+        {"index": 35, "title": "Appendix C. Presidents of the United States of America*", "content_id": "36bd43d4f1b358188832bf86ce645fad"},
+        {"index": 36, "title": "Appendix D. U.S. Political Map*", "content_id": "18becba147b45429963f1d7bce3d6714"},
+        {"index": 37, "title": "Appendix E. U.S. Topographical Map*", "content_id": "6b287c8443bd578f9884b4bef7339cfb"},
+        {"index": 38, "title": "Appendix F. United States Population Chart*", "content_id": "f3979bb13b1454babdca5677a7d8eb61"},
+        {"index": 39, "title": "Appendix G. Further Reading*", "content_id": "98b6fb27c1c456f9a398aaf39885de54"},
+        {"index": 40, "title": "Solutions", "content_id": "cdae9f450f6d538aa22bd0daeacd4383", "source_id": "a7ba2fb8-8925-4987-b182-5f4429d48daa-main-40-solutions"}
+      ],
+      "resource_folders": [
+        {"kind": "instructor", "title": "Instructor Resources", "content_id": "f87c4efd2bcb55bfbb9ea28fde884814", "resources": [
+          {"title": "Instructor Getting Started Guide", "content_id": "434366911e3f5e29a8026b78cb9fddbb", "coach_content": true}
+        ]},
+        {"kind": "student", "title": "Student Resources", "content_id": "bccb4bf7c8895ca48890849c90df24bd", "resources": [
+          {"title": "Student Getting Started Guide", "content_id": "9ca87cf062c35a7280ba223623a4e336", "coach_content": false}
+        ]}
+      ]
+    }
+  ]
+}
