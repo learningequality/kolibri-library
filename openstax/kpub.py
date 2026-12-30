@@ -89,8 +89,9 @@ def localize_images(page, images):
         name = next((name for name in images if name.startswith(stem)), None)
         if not name:
             response = get(url)
-            # some images have no data-media-type
-            media_type = img.get("data-media-type") or response.headers["Content-Type"].split(";")[0]
+            media_type = img.get("data-media-type")
+            if media_type not in IMAGE_EXTENSIONS:      # some are missing, or just "image/"
+                media_type = response.headers["Content-Type"].split(";")[0]
             name = "{}.{}".format(stem, IMAGE_EXTENSIONS[media_type])
             images[name] = response.content
         img.attrs = {key: value for key, value in img.attrs.items() if key in KEPT_IMAGE_ATTRS}
